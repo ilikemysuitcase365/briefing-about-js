@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<body>
+<p>CLICK THE BUTTON AND OBSERVE</p>
+<button onclick="myFunction()">Click to observe</button>
+<p id="hour"></p>
+<div id="greeting"></div>
+<script>
+function myFunction() {
+    var greeting;
+    var time = new Date().getHours();
+    if (time < 10) {
+        greeting = "CAT = DAWG";
+    }
+    else if (time < 20) {
+        greeting = "DAWG = CAT";
+    }
+    else {
+        greeting = "SKIBIDI TOILET";
+    }
+    document.getElementById("hour").innerHTML = "Current Hour is : " + time;
+    document.getElementById("greeting").innerHTML = greeting;
+}
+</script>
+</body>
+</html>
